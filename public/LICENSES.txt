@@ -1,4 +1,4 @@
-B2B SaaS 0.5.1 — third-party licences
+B2B SaaS 0.5.2 — third-party licences
 
 Music — CC0 (public domain), OpenGameArt.org:
   "Chiploop" by iamoneabe — https://opengameart.org/content/chiploop
@@ -8,7 +8,7 @@ Music — CC0 (public domain), OpenGameArt.org:
 Pictures of the founder, the laptops and the buildings were generated for Yes-Driven Development by the same author.
 
 ========================================================================
-Phaser 4.2.1 — https://github.com/phaserjs/phaser
+Phaser 4.3.0 — https://github.com/phaserjs/phaser
 ========================================================================
 
 The MIT License (MIT)
@@ -59,7 +59,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ========================================================================
-JetBrains Mono (font) 5.3.0 — https://github.com/JetBrains/JetBrainsMono
+JetBrains Mono (font) 5.3.1 — https://github.com/JetBrains/JetBrainsMono
 ========================================================================
 
 Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) JetBrainsMono-Italic[wght].ttf: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
@@ -157,7 +157,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ========================================================================
-Source Serif 4 (font) 5.3.1 — https://github.com/adobe-fonts/source-serif
+Source Serif 4 (font) 5.3.2 — https://github.com/adobe-fonts/source-serif
 ========================================================================
 
 Google Inc.

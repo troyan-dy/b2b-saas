@@ -60,11 +60,12 @@ English and Russian. The game takes the language of the browser; the last line o
 
 ## Build it yourself
 
-```
+```sh
 npm install
-npm run dev      # the game at http://localhost:5174/
-npm run build    # the build in dist/
-npm test         # formulas, saves, determinism
+npm run dev            # the game at http://localhost:5174/
+npm run build          # the build in dist/
+npm run lint           # ESLint checks on src/ and tests/
+npm test               # formulas, saves, determinism
 npm run test:coverage  # unit-test game rules and UI calculations, enforcing 100% per module
 ```
 
